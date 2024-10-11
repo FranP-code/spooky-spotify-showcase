@@ -9,6 +9,7 @@ export default function AlbumShowcase({
     ? album.images[0].url
     : "https://via.placeholder.com/150";
 
+  console.log(tracks);
   return (
     <div
       key={album.id}
@@ -21,7 +22,9 @@ export default function AlbumShowcase({
         </h4>
         <ul className="overflow-scroll">
           {tracks.map((track) => (
-            <li key={track.id}>{track.name}</li>
+            <li key={track.id}>
+              {track.position} {track.name}
+            </li>
           ))}
         </ul>
       </section>
