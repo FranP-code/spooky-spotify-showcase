@@ -50,7 +50,7 @@ export default async function SpotifyData({
     position: i + 1,
   }));
 
-  const tracksByAlbum = tracksData.body.items.reduce(
+  const tracksByAlbum = tracks.reduce(
     (acc: Record<string, TrackByAlbum>, track) => {
       if (!acc[track.album.id]) {
         const tracksWithAlbum = tracks.filter(
@@ -109,10 +109,6 @@ export default async function SpotifyData({
   // //   tracks: Track[];
   // //   tracksByAlbum: { [key: string]: Album };
   // // };
-  console.log("Albums:", albums);
-  console.log("Artists:", artists);
-  console.log("Tracks:", tracks);
-  console.log("Tracks by album:", tracksByAlbum);
 
   return (
     <>
