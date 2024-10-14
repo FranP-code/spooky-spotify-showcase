@@ -1,0 +1,9 @@
+{
+  "LoginPage": {
+    "subtitlePrefix": "",
+    "subtitlePostfix": "'s Cloudinary participation"
+  },
+  "SpotifyLogin": {
+    "text": "Login with Spotify"
+  }
+}
